@@ -1,0 +1,96 @@
+num,theme,name,page
+1,Population and Household Profile,Population below age 5 years (%),26
+2,Population and Household Profile,Population below age 15 years (%),26
+3,Population and Household Profile,Population age 60 years and above (%),26
+4,Population and Household Profile,Population living in households with electricity (%),26
+5,Population and Household Profile,Population living in households with an improved drinking-water source (%),26
+6,Population and Household Profile,Households using iodized salt (%),26
+7,Population and Household Profile,Households with any usual member covered under a health insurance/financing scheme (%),26
+8,Population and Household Profile,Households with any usual member having a bank account/post office account (%),26
+9,Population and Household Profile,Female population age 6 years and above who ever attended school (%),26
+10,Population and Household Profile,Households with any usual female members owning a house and/or land (alone or jointly with others) (%),26
+11,Population and Household Profile,Children age 2-4 years who attended pre-school (%),26
+12,Characteristics of Adults (age 15-49 years),Women with 10 or more years of schooling (%),26
+13,Characteristics of Adults (age 15-49 years),Men with 10 or more years of schooling (%),26
+14,Characteristics of Adults (age 15-49 years),Women who have ever used the internet (%),26
+15,Characteristics of Adults (age 15-49 years),Men who have ever used the internet (%),26
+16,Marriage and Fertility,Women age 20-24 years married before age 18 years (%),26
+17,Marriage and Fertility,Men age 25-29 years married before age 21 years (%),26
+18,Marriage and Fertility,Total fertility rate (children per woman),26
+19,Marriage and Fertility,Women age 15-19 years who were already mothers or pregnant at the time of the survey (%),26
+20,Current Use of Family Planning Methods (currently married women age 15 49 years),Any method (%),26
+21,Current Use of Family Planning Methods (currently married women age 15 49 years),Any modern method (%),26
+22,Current Use of Family Planning Methods (currently married women age 15 49 years),Any traditional method (%),26
+23,Current Use of Family Planning Methods (currently married women age 15 49 years),Female sterilization (%),26
+24,Current Use of Family Planning Methods (currently married women age 15 49 years),Male sterilization (%),26
+25,Unmet Need for Family Planning (currently married women age 15 49 years),Total unmet need (%),26
+26,Unmet Need for Family Planning (currently married women age 15 49 years),Unmet need for spacing (%),26
+27,Unmet Need for Family Planning (currently married women age 15 49 years),Unmet need for limiting (%),26
+28,Antenatal Care (for last birth in the 5 years before the survey),Mothers who had an antenatal check-up in the first trimester (%),26
+29,Antenatal Care (for last birth in the 5 years before the survey),Mothers who had any antenatal care visits (%),26
+30,Antenatal Care (for last birth in the 5 years before the survey),Mothers who had at least 4 antenatal care visits (%),26
+31,Antenatal Care (for last birth in the 5 years before the survey),Mothers whose last birth was protected against neonatal tetanus (%),26
+32,Antenatal Care (for last birth in the 5 years before the survey),Mothers who consumed iron folic acid for 100 days or more when they were pregnant (%),26
+33,Antenatal Care (for last birth in the 5 years before the survey),Mothers who consumed iron folic acid for 180 days or more when they were pregnant (%),26
+34,Antenatal Care (for last birth in the 5 years before the survey),Registered pregnancies for which the mother received a Mother and Child Protection (MCP) card (%),26
+35,Delivery Care (for births in the 5 years before the survey),Institutional births (%),26
+36,Delivery Care (for births in the 5 years before the survey),Institutional births in public facility (%),26
+37,Delivery Care (for births in the 5 years before the survey),Births attended by skilled health personnel (%),26
+38,Delivery Care (for births in the 5 years before the survey),Births delivered by caesarean section (%),26
+39,Delivery Care (for births in the 5 years before the survey),Births in a private health facility that were delivered by caesarean section (%),26
+40,Delivery Care (for births in the 5 years before the survey),Births in a public health facility that were delivered by caesarean section (%),26
+41,Postnatal Care (for last birth in the 5 years before the survey),Mothers who received postnatal care from a doctor/nurse/LHV/ANM/midwife/other health personnel within 2 days of delivery+ (%),27
+42,Postnatal Care (for last birth in the 5 years before the survey),Children born at home who were taken to a health facility for a check-up within 24 hours of birth (%),27
+43,Postnatal Care (for last birth in the 5 years before the survey),Children who received postnatal care from a doctor/nurse/LHV/ANM/midwife/ other health personnel within 2 days of delivery+ (%),27
+44,Child Vaccinations and Vitamin A Supplementation,Children age 12-23 months fully vaccinated based on information from either vaccination card or mother's recall (%),27
+45,Child Vaccinations and Vitamin A Supplementation,Children age 12-23 months fully vaccinated based on information from vaccination card only (%),27
+46,Child Vaccinations and Vitamin A Supplementation,Children age 12-23 months who have received any vaccine (%),27
+47,Child Vaccinations and Vitamin A Supplementation,Children age 12-23 months who have received BCG (%),27
+48,Child Vaccinations and Vitamin A Supplementation,Children age 12-23 months who have received 3 doses of polio vaccine (%),27
+49,Child Vaccinations and Vitamin A Supplementation,Children age 12-23 months who have received 3 doses of pentavalent vaccine (%),27
+50,Child Vaccinations and Vitamin A Supplementation,Children age 12-23 months who have received the first dose of measles-containing vaccine (MCV) (%),27
+51,Child Vaccinations and Vitamin A Supplementation,Children age 24-35 months who have received a second dose of measles-containing vaccine (MCV) (%),27
+52,Child Vaccinations and Vitamin A Supplementation,Children age 12-23 months who have received birth dose of hepatitis B vaccine (%),27
+53,Child Vaccinations and Vitamin A Supplementation,Children age 12-23 months who have received 3 doses of rotavirus vaccine (%),27
+54,Child Vaccinations and Vitamin A Supplementation,Children age 9-35 months who received a vitamin A dose in the last 6 months (%),27
+55,Child Vaccinations and Vitamin A Supplementation,Children age 12-23 months who received most of their vaccinations in a public health facility (%),27
+56,Child Vaccinations and Vitamin A Supplementation,Children age 12-23 months who received most of their vaccinations in a private health facility (%),27
+57,Treatment of Childhood Diseases (children under age 5 years),Prevalence of diarrhoea in the 2 weeks preceding the survey (%),27
+58,Treatment of Childhood Diseases (children under age 5 years),Prevalence of severe diarrhoea in the 2 weeks preceding the survey (%),27
+59,Treatment of Childhood Diseases (children under age 5 years),Prevalence of symptoms of acute respiratory infection (ARI) in the 2 weeks preceding the survey (%),27
+60,Treatment of Childhood Diseases (children under age 5 years),Children with fever or symptoms of ARI in the 2 weeks preceding the survey taken to a health facility or health provider (%),27
+61,Child Feeding Practices and Nutritional Status of Children,Children under age 3 years breastfed within one hour of birth (%),27
+62,Child Feeding Practices and Nutritional Status of Children,Children under age 6 months exclusively breastfed (%),27
+63,Child Feeding Practices and Nutritional Status of Children,Children under age 6 months currently breastfeeding (%),27
+64,Child Feeding Practices and Nutritional Status of Children,Children under age 6 months exclusively breastfed or breastfeeding and consuming plain ater only/other milk (%),27
+65,Child Feeding Practices and Nutritional Status of Children,Children age 6-8 months receiving solid or semi-solid food and breastmilk (%),27
+66,Child Feeding Practices and Nutritional Status of Children,Breastfeeding children age 6-23 months receiving an adequate diet (%),27
+67,Child Feeding Practices and Nutritional Status of Children,Non-breastfeeding children age 6-23 months receiving an adequate diet (%),27
+68,Child Feeding Practices and Nutritional Status of Children,Total children age 6-23 months receiving an adequate diet (%),27
+69,Child Feeding Practices and Nutritional Status of Children,Children under 5 years who are stunted (height-for-age) (%),27
+70,Child Feeding Practices and Nutritional Status of Children,Children under 5 years who are wasted (weight-for-height) (%),27
+71,Child Feeding Practices and Nutritional Status of Children,Children under 5 years who are severely wasted (weight-for-height) (%),27
+72,Child Feeding Practices and Nutritional Status of Children,Children under 5 years who are underweight (weight-for-age) (%),27
+73,Child Feeding Practices and Nutritional Status of Children,Children under 5 years who are overweight (weight-for-height) (%),27
+74,Nutritional Status of Adults (age 15-49 years),Women whose Body Mass Index (BMI) is below normal (BMI <18.5 kg/m2) (%),28
+75,Nutritional Status of Adults (age 15-49 years),Men whose Body Mass Index (BMI) is below normal (BMI <18.5 kg/m2) (%),28
+78,Women,Blood sugar level - high (141-160 mg/dl) (%),28
+79,Women,Blood sugar level - very high (>160 mg/dl) (%),28
+80,Women,Blood sugar level - high or very high (>140 mg/dl) or taking medicine to control blood sugar level (%),28
+81,Men,Blood sugar level - high (141-160 mg/dl) (%),28
+82,Men,Blood sugar level - very high (>160 mg/dl) (%),28
+83,Men,Blood sugar level - high or very high (>140 mg/dl) or taking medicine to control blood sugar level (%),28
+84,Women,Mildly elevated blood pressure (Systolic 140-159 mm of Hg and/or Diastolic 90-99 mm of Hg) (%) medicine to control blood pressure (%),28
+87,Men,Mildly elevated blood pressure (Systolic 140-159 mm of Hg and/or Diastolic 90-99 mm of Hg) (%) medicine to control blood pressure (%),28
+90,Women's Empowerment (women age 15-49 years),Currently married women who usually participate in three household decisions (%),28
+91,Women's Empowerment (women age 15-49 years),Women who worked in the last 12 months and were paid in cash (%),28
+92,Women's Empowerment (women age 15-49 years),Women having a bank or savings account that they themselves use (%),28
+93,Women's Empowerment (women age 15-49 years),Women having a mobile phone that they themselves use (%),28
+94,Women's Empowerment (women age 15-49 years),Women age 15-24 years who use hygienic methods of protection during their menstrual period (%),28
+95,Gender Based Violence (age 18-49 years),Ever-married women age 18-49 years who have ever experienced spousal violence (%),28
+96,Gender Based Violence (age 18-49 years),Ever-married women age 18-49 years who have experienced physical violence during any pregnancy (%),28
+97,Gender Based Violence (age 18-49 years),Young women age 18-29 years who experienced sexual violence by age 18 (%),28
+98,Tobacco Use and Alcohol Consumption among Adults (age 15 years and above),Women age 15 years and above who use any kind of tobacco (%),28
+99,Tobacco Use and Alcohol Consumption among Adults (age 15 years and above),Men age 15 years and above who use any kind of tobacco (%),28
+100,Tobacco Use and Alcohol Consumption among Adults (age 15 years and above),Women age 15 years and above who consume alcohol (%),28
+101,Tobacco Use and Alcohol Consumption among Adults (age 15 years and above),Men age 15 years and above who consume alcohol (%),28
