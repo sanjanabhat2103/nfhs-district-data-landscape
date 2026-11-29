@@ -1,0 +1,10 @@
+round,num,name,reason
+nfhs6,76,Women who are overweight or obese (BMI ≥25.0 kg/m2) (%),Row not extractable as text (≥ symbol); read from PDF page 28
+nfhs6,77,Men who are overweight or obese (BMI ≥25.0 kg/m2) (%),Row not extractable as text (≥ symbol); read from PDF page 28
+nfhs6,85,Moderately or severely elevated blood pressure (Systolic ≥160 mm of Hg and/or Diastolic ≥100 mm of Hg) (%),Row not extractable as text (≥ symbol); read from PDF page 28
+nfhs6,86,Elevated blood pressure (Systolic ≥140 mm of Hg and/or Diastolic ≥90 mm of Hg) or taking medicine to control blood pressure (%),Row not extractable as text (≥ symbol); read from PDF page 28
+nfhs6,88,Moderately or severely elevated blood pressure (Systolic ≥160 mm of Hg and/or Diastolic ≥100 mm of Hg) (%),Row not extractable as text (≥ symbol); read from PDF page 28
+nfhs6,89,Elevated blood pressure (Systolic ≥140 mm of Hg and/or Diastolic ≥90 mm of Hg) or taking medicine to control blood pressure (%),Row not extractable as text (≥ symbol); read from PDF page 28
+nfhs6,64,Children under age 6 months exclusively breastfed or breastfeeding and consuming plain water only/other milk (%),Extraction dropped a letter ('ater'); checked against PDF page 27
+nfhs5,115,Women who have comprehensive knowledge of HIV/AIDS (%),Footnote number 24 stuck to 'knowledge'
+nfhs5,116,Men who have comprehensive knowledge of HIV/AIDS (%),Footnote number 24 stuck to 'knowledge'

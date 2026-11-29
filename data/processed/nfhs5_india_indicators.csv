@@ -1,132 +1,132 @@
-num,theme,name,page
-1,Population and Household Profile,Female population age 6 years and above who ever attended school (%),23
-2,Population and Household Profile,Population below age 15 years (%),23
-3,Population and Household Profile,"Sex ratio of the total population (females per 1,000 males)",23
-4,Population and Household Profile,"Sex ratio at birth for children born in the last five years (females per 1,000 males)",23
-5,Population and Household Profile,Children under age 5 years whose birth was registered with the civil authority (%),23
-6,Population and Household Profile,Deaths in the last 3 years registered with the civil authority (%),23
-7,Population and Household Profile,Population living in households with electricity (%),23
-8,Population and Household Profile,Population living in households with an improved drinking-water source (%),23
-9,Population and Household Profile,Population living in households that use an improved sanitation facility (%),23
-10,Population and Household Profile,Households using clean fuel for cooking (%),23
-11,Population and Household Profile,Households using iodized salt (%),23
-12,Population and Household Profile,Households with any usual member covered under a health insurance/financing scheme (%),23
-13,Population and Household Profile,Children age 5 years who attended pre-primary school during the school year 2019-20 (%),23
-14,Characteristics of Adults (age 15-49 years),Women who are literate (%),23
-15,Characteristics of Adults (age 15-49 years),Men who are literate (%),23
-16,Characteristics of Adults (age 15-49 years),Women with 10 or more years of schooling (%),23
-17,Characteristics of Adults (age 15-49 years),Men with 10 or more years of schooling (%),23
-18,Characteristics of Adults (age 15-49 years),Women who have ever used the internet (%),23
-19,Characteristics of Adults (age 15-49 years),Men who have ever used the internet (%),23
-20,Marriage and Fertility,Women age 20-24 years married before age 18 years (%),23
-21,Marriage and Fertility,Men age 25-29 years married before age 21 years (%),23
-22,Marriage and Fertility,Total fertility rate (children per woman),23
-23,Marriage and Fertility,Women age 15-19 years who were already mothers or pregnant at the time of the survey (%),23
-24,Marriage and Fertility,Adolescent fertility rate for women age 15-19 years,23
-25,"Infant and Child Mortality Rates (per 1,000 live births)",Neonatal mortality rate (NNMR),23
-26,"Infant and Child Mortality Rates (per 1,000 live births)",Infant mortality rate (IMR),23
-27,"Infant and Child Mortality Rates (per 1,000 live births)",Under-five mortality rate (U5MR),23
-28,Current Use of Family Planning Methods (currently married women age 15–49 years),Any method (%),23
-29,Current Use of Family Planning Methods (currently married women age 15–49 years),Any modern method (%),23
-30,Current Use of Family Planning Methods (currently married women age 15–49 years),Female sterilization (%),23
-31,Current Use of Family Planning Methods (currently married women age 15–49 years),Male sterilization (%),23
-32,Current Use of Family Planning Methods (currently married women age 15–49 years),IUD/PPIUD (%),23
-33,Current Use of Family Planning Methods (currently married women age 15–49 years),Pill (%),23
-34,Current Use of Family Planning Methods (currently married women age 15–49 years),Condom (%),23
-35,Current Use of Family Planning Methods (currently married women age 15–49 years),Injectables (%),23
-36,Unmet Need for Family Planning (currently married women age 15–49 years),Total unmet need (%),23
-37,Unmet Need for Family Planning (currently married women age 15–49 years),Unmet need for spacing (%),23
-38,Quality of Family Planning Services,Health worker ever talked to female non-users about family planning (%),23
-39,Quality of Family Planning Services,Current users ever told about side effects of current method (%),23
-40,Maternity Care (for last birth in the 5 years before the survey),Mothers who had an antenatal check-up in the first trimester (%),24
-41,Maternity Care (for last birth in the 5 years before the survey),Mothers who had at least 4 antenatal care visits (%),24
-42,Maternity Care (for last birth in the 5 years before the survey),Mothers whose last birth was protected against neonatal tetanus (%),24
-43,Maternity Care (for last birth in the 5 years before the survey),Mothers who consumed iron folic acid for 100 days or more when they were pregnant (%),24
-44,Maternity Care (for last birth in the 5 years before the survey),Mothers who consumed iron folic acid for 180 days or more when they were pregnant (%),24
-45,Maternity Care (for last birth in the 5 years before the survey),Registered pregnancies for which the mother received a Mother and Child Protection (MCP) card (%),24
-46,Maternity Care (for last birth in the 5 years before the survey),Mothers who received postnatal care from a doctor/nurse/LHV/ANM/midwife/other health personnel within 2 days of delivery (%),24
-47,Maternity Care (for last birth in the 5 years before the survey),Average out-of-pocket expenditure per delivery in a public health facility (Rs.),24
-48,Maternity Care (for last birth in the 5 years before the survey),Children born at home who were taken to a health facility for a check-up within 24 hours of birth (%),24
-49,Maternity Care (for last birth in the 5 years before the survey),Children who received postnatal care from a doctor/nurse/LHV/ANM/midwife/other health personnel within 2 days of delivery (%),24
-50,Delivery Care (for births in the 5 years before the survey),Institutional births (%),24
-51,Delivery Care (for births in the 5 years before the survey),Institutional births in public facility (%),24
-52,Delivery Care (for births in the 5 years before the survey),Home births that were conducted by skilled health personnel (%),24
-53,Delivery Care (for births in the 5 years before the survey),Births attended by skilled health personnel (%),24
-54,Delivery Care (for births in the 5 years before the survey),Births delivered by caesarean section (%),24
-55,Delivery Care (for births in the 5 years before the survey),Births in a private health facility that were delivered by caesarean section (%),24
-56,Delivery Care (for births in the 5 years before the survey),Births in a public health facility that were delivered by caesarean section (%),24
-57,Child Vaccinations and Vitamin A Supplementation,Children age 12-23 months fully vaccinated based on information from either vaccination card or mother's recall (%),24
-58,Child Vaccinations and Vitamin A Supplementation,Children age 12-23 months fully vaccinated based on information from vaccination card only (%),24
-59,Child Vaccinations and Vitamin A Supplementation,Children age 12-23 months who have received BCG (%),24
-60,Child Vaccinations and Vitamin A Supplementation,Children age 12-23 months who have received 3 doses of polio vaccine (%),24
-61,Child Vaccinations and Vitamin A Supplementation,Children age 12-23 months who have received 3 doses of penta or DPT vaccine (%),24
-62,Child Vaccinations and Vitamin A Supplementation,Children age 12-23 months who have received the first dose of measles-containing vaccine (MCV) (%),24
-63,Child Vaccinations and Vitamin A Supplementation,Children age 24-35 months who have received a second dose of measles-containing vaccine (MCV) (%),24
-64,Child Vaccinations and Vitamin A Supplementation,Children age 12-23 months who have received 3 doses of rotavirus vaccine (%),24
-65,Child Vaccinations and Vitamin A Supplementation,Children age 12-23 months who have received 3 doses of penta or hepatitis B vaccine (%),24
-66,Child Vaccinations and Vitamin A Supplementation,Children age 9-35 months who received a vitamin A dose in the last 6 months (%),24
-67,Child Vaccinations and Vitamin A Supplementation,Children age 12-23 months who received most of their vaccinations in a public health facility (%),24
-68,Child Vaccinations and Vitamin A Supplementation,Children age 12-23 months who received most of their vaccinations in a private health facility (%),24
-69,Treatment of Childhood Diseases (children under age 5 years),Prevalence of diarrhoea in the 2 weeks preceding the survey (%),24
-70,Treatment of Childhood Diseases (children under age 5 years),Children with diarrhoea in the 2 weeks preceding the survey who received oral rehydration salts (ORS) (%),24
-71,Treatment of Childhood Diseases (children under age 5 years),Children with diarrhoea in the 2 weeks preceding the survey who received zinc (%),24
-72,Treatment of Childhood Diseases (children under age 5 years),Children with diarrhoea in the 2 weeks preceding the survey taken to a health facility or health provider (%),24
-73,Treatment of Childhood Diseases (children under age 5 years),Prevalence of symptoms of acute respiratory infection (ARI) in the 2 weeks preceding the survey (%),24
-74,Treatment of Childhood Diseases (children under age 5 years),Children with fever or symptoms of ARI in the 2 weeks preceding the survey taken to a health facility or health provider (%),24
-75,Child Feeding Practices and Nutritional Status of Children,Children under age 3 years breastfed within one hour of birth (%),25
-76,Child Feeding Practices and Nutritional Status of Children,Children under age 6 months exclusively breastfed (%),25
-77,Child Feeding Practices and Nutritional Status of Children,Children age 6-8 months receiving solid or semi-solid food and breastmilk (%),25
-78,Child Feeding Practices and Nutritional Status of Children,Breastfeeding children age 6-23 months receiving an adequate diet (%),25
-79,Child Feeding Practices and Nutritional Status of Children,Non-breastfeeding children age 6-23 months receiving an adequate diet (%),25
-80,Child Feeding Practices and Nutritional Status of Children,Total children age 6-23 months receiving an adequate diet (%),25
-81,Child Feeding Practices and Nutritional Status of Children,Children under 5 years who are stunted (height-for-age) (%),25
-82,Child Feeding Practices and Nutritional Status of Children,Children under 5 years who are wasted (weight-for-height) (%),25
-83,Child Feeding Practices and Nutritional Status of Children,Children under 5 years who are severely wasted (weight-for-height) (%),25
-84,Child Feeding Practices and Nutritional Status of Children,Children under 5 years who are underweight (weight-for-age) (%),25
-85,Child Feeding Practices and Nutritional Status of Children,Children under 5 years who are overweight (weight-for-height) (%),25
-86,Nutritional Status of Adults (age 15-49 years),Women whose Body Mass Index (BMI) is below normal (BMI <18.5 kg/m2) (%),25
-87,Nutritional Status of Adults (age 15-49 years),Men whose Body Mass Index (BMI) is below normal (BMI <18.5 kg/m2) (%),25
-88,Nutritional Status of Adults (age 15-49 years),Women who are overweight or obese (BMI ≥25.0 kg/m2) (%),25
-89,Nutritional Status of Adults (age 15-49 years),Men who are overweight or obese (BMI ≥25.0 kg/m2) (%),25
-90,Nutritional Status of Adults (age 15-49 years),Women who have high risk waist-to-hip ratio (≥0.85) (%),25
-91,Nutritional Status of Adults (age 15-49 years),Men who have high risk waist-to-hip ratio (≥0.90) (%),25
-92,Anaemia among Children and Adults,Children age 6-59 months who are anaemic (<11.0 g/dl) (%),25
-93,Anaemia among Children and Adults,Non-pregnant women age 15-49 years who are anaemic (<12.0 g/dl) (%),25
-94,Anaemia among Children and Adults,Pregnant women age 15-49 years who are anaemic (<11.0 g/dl) (%),25
-95,Anaemia among Children and Adults,All women age 15-49 years who are anaemic (%),25
-96,Anaemia among Children and Adults,All women age 15-19 years who are anaemic (%),25
-97,Anaemia among Children and Adults,Men age 15-49 years who are anaemic (<13.0 g/dl) (%),25
-98,Anaemia among Children and Adults,Men age 15-19 years who are anaemic (<13.0 g/dl) (%),25
-99,Women,Blood sugar level - high (141-160 mg/dl) (%),25
-100,Women,Blood sugar level - very high (>160 mg/dl) (%),25
-101,Women,Blood sugar level - high or very high (>140 mg/dl) or taking medicine to control blood sugar level (%),25
-102,Men,Blood sugar level - high (141-160 mg/dl) (%),25
-103,Men,Blood sugar level - very high (>160 mg/dl) (%),25
-104,Men,Blood sugar level - high or very high (>140 mg/dl) or taking medicine to control blood sugar level (%),25
-105,Women,Mildly elevated blood pressure (Systolic 140-159 mm of Hg and/or Diastolic 90-99 mm of Hg) (%),25
-106,Women,Moderately or severely elevated blood pressure (Systolic ≥160 mm of Hg and/or Diastolic ≥100 mm of Hg) (%),25
-107,Women,Elevated blood pressure (Systolic ≥140 mm of Hg and/or Diastolic ≥90 mm of Hg) or taking medicine to control blood pressure (%),25
-108,Men,Mildly elevated blood pressure (Systolic 140-159 mm of Hg and/or Diastolic 90-99 mm of Hg) (%),25
-109,Men,Moderately or severely elevated blood pressure (Systolic ≥160 mm of Hg and/or Diastolic ≥100 mm of Hg) (%),25
-110,Men,Elevated blood pressure (Systolic ≥140 mm of Hg and/or Diastolic ≥90 mm of Hg) or taking medicine to control blood pressure (%),25
-111,Women,Ever undergone a screening test for cervical cancer (%),26
-112,Women,Ever undergone a breast examination for breast cancer (%),26
-113,Women,Ever undergone an oral cavity examination for oral cancer (%),26
-114,Men,Ever undergone an oral cavity examination for oral cancer (%),26
-115,Knowledge of HIV/AIDS among Adults (age 15-49 years),Women who have comprehensive knowledge24 of HIV/AIDS (%),26
-116,Knowledge of HIV/AIDS among Adults (age 15-49 years),Men who have comprehensive knowledge24 of HIV/AIDS (%),26
-117,Knowledge of HIV/AIDS among Adults (age 15-49 years),Women who know that consistent condom use can reduce the chance of getting,26
-118,HIV/AIDS (%),Men who know that consistent condom use can reduce the chance of getting HIV/AIDS (%),26
-119,Women's Empowerment (women age 15-49 years),Currently married women who usually participate in three household decisions (%),26
-120,Women's Empowerment (women age 15-49 years),Women who worked in the last 12 months and were paid in cash (%),26
-121,Women's Empowerment (women age 15-49 years),Women owning a house and/or land (alone or jointly with others) (%),26
-122,Women's Empowerment (women age 15-49 years),Women having a bank or savings account that they themselves use (%),26
-123,Women's Empowerment (women age 15-49 years),Women having a mobile phone that they themselves use (%),26
-124,Women's Empowerment (women age 15-49 years),Women age 15-24 years who use hygienic methods of protection during their menstrual period (%),26
-125,Gender Based Violence (age 18-49 years),Ever-married women age 18-49 years who have ever experienced spousal violence (%),26
-126,Gender Based Violence (age 18-49 years),Ever-married women age 18-49 years who have experienced physical violence during any pregnancy (%),26
-127,Gender Based Violence (age 18-49 years),Young women age 18-29 years who experienced sexual violence by age 18 (%),26
-128,Tobacco Use and Alcohol Consumption among Adults (age 15 years and above),Women age 15 years and above who use any kind of tobacco (%),26
-129,Tobacco Use and Alcohol Consumption among Adults (age 15 years and above),Men age 15 years and above who use any kind of tobacco (%),26
-130,Tobacco Use and Alcohol Consumption among Adults (age 15 years and above),Women age 15 years and above who consume alcohol (%),26
-131,Tobacco Use and Alcohol Consumption among Adults (age 15 years and above),Men age 15 years and above who consume alcohol (%),26
+num,theme,group,name,page,name_source
+1,Population and Household Profile,,Female population age 6 years and above who ever attended school (%),23,extracted
+2,Population and Household Profile,,Population below age 15 years (%),23,extracted
+3,Population and Household Profile,,"Sex ratio of the total population (females per 1,000 males)",23,extracted
+4,Population and Household Profile,,"Sex ratio at birth for children born in the last five years (females per 1,000 males)",23,extracted
+5,Population and Household Profile,,Children under age 5 years whose birth was registered with the civil authority (%),23,extracted
+6,Population and Household Profile,,Deaths in the last 3 years registered with the civil authority (%),23,extracted
+7,Population and Household Profile,,Population living in households with electricity (%),23,extracted
+8,Population and Household Profile,,Population living in households with an improved drinking-water source (%),23,extracted
+9,Population and Household Profile,,Population living in households that use an improved sanitation facility (%),23,extracted
+10,Population and Household Profile,,Households using clean fuel for cooking (%),23,extracted
+11,Population and Household Profile,,Households using iodized salt (%),23,extracted
+12,Population and Household Profile,,Households with any usual member covered under a health insurance/financing scheme (%),23,extracted
+13,Population and Household Profile,,Children age 5 years who attended pre-primary school during the school year 2019-20 (%),23,extracted
+14,Characteristics of Adults (age 15-49 years),,Women who are literate (%),23,extracted
+15,Characteristics of Adults (age 15-49 years),,Men who are literate (%),23,extracted
+16,Characteristics of Adults (age 15-49 years),,Women with 10 or more years of schooling (%),23,extracted
+17,Characteristics of Adults (age 15-49 years),,Men with 10 or more years of schooling (%),23,extracted
+18,Characteristics of Adults (age 15-49 years),,Women who have ever used the internet (%),23,extracted
+19,Characteristics of Adults (age 15-49 years),,Men who have ever used the internet (%),23,extracted
+20,Marriage and Fertility,,Women age 20-24 years married before age 18 years (%),23,extracted
+21,Marriage and Fertility,,Men age 25-29 years married before age 21 years (%),23,extracted
+22,Marriage and Fertility,,Total fertility rate (children per woman),23,extracted
+23,Marriage and Fertility,,Women age 15-19 years who were already mothers or pregnant at the time of the survey (%),23,extracted
+24,Marriage and Fertility,,Adolescent fertility rate for women age 15-19 years,23,extracted
+25,"Infant and Child Mortality Rates (per 1,000 live births)",,Neonatal mortality rate (NNMR),23,extracted
+26,"Infant and Child Mortality Rates (per 1,000 live births)",,Infant mortality rate (IMR),23,extracted
+27,"Infant and Child Mortality Rates (per 1,000 live births)",,Under-five mortality rate (U5MR),23,extracted
+28,Current Use of Family Planning Methods (currently married women age 15-49 years),,Any method (%),23,extracted
+29,Current Use of Family Planning Methods (currently married women age 15-49 years),,Any modern method (%),23,extracted
+30,Current Use of Family Planning Methods (currently married women age 15-49 years),,Female sterilization (%),23,extracted
+31,Current Use of Family Planning Methods (currently married women age 15-49 years),,Male sterilization (%),23,extracted
+32,Current Use of Family Planning Methods (currently married women age 15-49 years),,IUD/PPIUD (%),23,extracted
+33,Current Use of Family Planning Methods (currently married women age 15-49 years),,Pill (%),23,extracted
+34,Current Use of Family Planning Methods (currently married women age 15-49 years),,Condom (%),23,extracted
+35,Current Use of Family Planning Methods (currently married women age 15-49 years),,Injectables (%),23,extracted
+36,Unmet Need for Family Planning (currently married women age 15-49 years),,Total unmet need (%),23,extracted
+37,Unmet Need for Family Planning (currently married women age 15-49 years),,Unmet need for spacing (%),23,extracted
+38,Quality of Family Planning Services,,Health worker ever talked to female non-users about family planning (%),23,extracted
+39,Quality of Family Planning Services,,Current users ever told about side effects of current method (%),23,extracted
+40,Maternity Care (for last birth in the 5 years before the survey),,Mothers who had an antenatal check-up in the first trimester (%),24,extracted
+41,Maternity Care (for last birth in the 5 years before the survey),,Mothers who had at least 4 antenatal care visits (%),24,extracted
+42,Maternity Care (for last birth in the 5 years before the survey),,Mothers whose last birth was protected against neonatal tetanus (%),24,extracted
+43,Maternity Care (for last birth in the 5 years before the survey),,Mothers who consumed iron folic acid for 100 days or more when they were pregnant (%),24,extracted
+44,Maternity Care (for last birth in the 5 years before the survey),,Mothers who consumed iron folic acid for 180 days or more when they were pregnant (%),24,extracted
+45,Maternity Care (for last birth in the 5 years before the survey),,Registered pregnancies for which the mother received a Mother and Child Protection (MCP) card (%),24,extracted
+46,Maternity Care (for last birth in the 5 years before the survey),,Mothers who received postnatal care from a doctor/nurse/LHV/ANM/midwife/other health personnel within 2 days of delivery (%),24,extracted
+47,Maternity Care (for last birth in the 5 years before the survey),,Average out-of-pocket expenditure per delivery in a public health facility (Rs.),24,extracted
+48,Maternity Care (for last birth in the 5 years before the survey),,Children born at home who were taken to a health facility for a check-up within 24 hours of birth (%),24,extracted
+49,Maternity Care (for last birth in the 5 years before the survey),,Children who received postnatal care from a doctor/nurse/LHV/ANM/midwife/other health personnel within 2 days of delivery (%),24,extracted
+50,Delivery Care (for births in the 5 years before the survey),,Institutional births (%),24,extracted
+51,Delivery Care (for births in the 5 years before the survey),,Institutional births in public facility (%),24,extracted
+52,Delivery Care (for births in the 5 years before the survey),,Home births that were conducted by skilled health personnel (%),24,extracted
+53,Delivery Care (for births in the 5 years before the survey),,Births attended by skilled health personnel (%),24,extracted
+54,Delivery Care (for births in the 5 years before the survey),,Births delivered by caesarean section (%),24,extracted
+55,Delivery Care (for births in the 5 years before the survey),,Births in a private health facility that were delivered by caesarean section (%),24,extracted
+56,Delivery Care (for births in the 5 years before the survey),,Births in a public health facility that were delivered by caesarean section (%),24,extracted
+57,Child Vaccinations and Vitamin A Supplementation,,Children age 12-23 months fully vaccinated based on information from either vaccination card or mother's recall (%),24,extracted
+58,Child Vaccinations and Vitamin A Supplementation,,Children age 12-23 months fully vaccinated based on information from vaccination card only (%),24,extracted
+59,Child Vaccinations and Vitamin A Supplementation,,Children age 12-23 months who have received BCG (%),24,extracted
+60,Child Vaccinations and Vitamin A Supplementation,,Children age 12-23 months who have received 3 doses of polio vaccine (%),24,extracted
+61,Child Vaccinations and Vitamin A Supplementation,,Children age 12-23 months who have received 3 doses of penta or DPT vaccine (%),24,extracted
+62,Child Vaccinations and Vitamin A Supplementation,,Children age 12-23 months who have received the first dose of measles-containing vaccine (MCV) (%),24,extracted
+63,Child Vaccinations and Vitamin A Supplementation,,Children age 24-35 months who have received a second dose of measles-containing vaccine (MCV) (%),24,extracted
+64,Child Vaccinations and Vitamin A Supplementation,,Children age 12-23 months who have received 3 doses of rotavirus vaccine (%),24,extracted
+65,Child Vaccinations and Vitamin A Supplementation,,Children age 12-23 months who have received 3 doses of penta or hepatitis B vaccine (%),24,extracted
+66,Child Vaccinations and Vitamin A Supplementation,,Children age 9-35 months who received a vitamin A dose in the last 6 months (%),24,extracted
+67,Child Vaccinations and Vitamin A Supplementation,,Children age 12-23 months who received most of their vaccinations in a public health facility (%),24,extracted
+68,Child Vaccinations and Vitamin A Supplementation,,Children age 12-23 months who received most of their vaccinations in a private health facility (%),24,extracted
+69,Treatment of Childhood Diseases (children under age 5 years),,Prevalence of diarrhoea in the 2 weeks preceding the survey (%),24,extracted
+70,Treatment of Childhood Diseases (children under age 5 years),,Children with diarrhoea in the 2 weeks preceding the survey who received oral rehydration salts (ORS) (%),24,extracted
+71,Treatment of Childhood Diseases (children under age 5 years),,Children with diarrhoea in the 2 weeks preceding the survey who received zinc (%),24,extracted
+72,Treatment of Childhood Diseases (children under age 5 years),,Children with diarrhoea in the 2 weeks preceding the survey taken to a health facility or health provider (%),24,extracted
+73,Treatment of Childhood Diseases (children under age 5 years),,Prevalence of symptoms of acute respiratory infection (ARI) in the 2 weeks preceding the survey (%),24,extracted
+74,Treatment of Childhood Diseases (children under age 5 years),,Children with fever or symptoms of ARI in the 2 weeks preceding the survey taken to a health facility or health provider (%),24,extracted
+75,Child Feeding Practices and Nutritional Status of Children,,Children under age 3 years breastfed within one hour of birth (%),25,extracted
+76,Child Feeding Practices and Nutritional Status of Children,,Children under age 6 months exclusively breastfed (%),25,extracted
+77,Child Feeding Practices and Nutritional Status of Children,,Children age 6-8 months receiving solid or semi-solid food and breastmilk (%),25,extracted
+78,Child Feeding Practices and Nutritional Status of Children,,Breastfeeding children age 6-23 months receiving an adequate diet (%),25,extracted
+79,Child Feeding Practices and Nutritional Status of Children,,Non-breastfeeding children age 6-23 months receiving an adequate diet (%),25,extracted
+80,Child Feeding Practices and Nutritional Status of Children,,Total children age 6-23 months receiving an adequate diet (%),25,extracted
+81,Child Feeding Practices and Nutritional Status of Children,,Children under 5 years who are stunted (height-for-age) (%),25,extracted
+82,Child Feeding Practices and Nutritional Status of Children,,Children under 5 years who are wasted (weight-for-height) (%),25,extracted
+83,Child Feeding Practices and Nutritional Status of Children,,Children under 5 years who are severely wasted (weight-for-height) (%),25,extracted
+84,Child Feeding Practices and Nutritional Status of Children,,Children under 5 years who are underweight (weight-for-age) (%),25,extracted
+85,Child Feeding Practices and Nutritional Status of Children,,Children under 5 years who are overweight (weight-for-height) (%),25,extracted
+86,Nutritional Status of Adults (age 15-49 years),,Women whose Body Mass Index (BMI) is below normal (BMI <18.5 kg/m2) (%),25,extracted
+87,Nutritional Status of Adults (age 15-49 years),,Men whose Body Mass Index (BMI) is below normal (BMI <18.5 kg/m2) (%),25,extracted
+88,Nutritional Status of Adults (age 15-49 years),,Women who are overweight or obese (BMI ≥25.0 kg/m2) (%),25,extracted
+89,Nutritional Status of Adults (age 15-49 years),,Men who are overweight or obese (BMI ≥25.0 kg/m2) (%),25,extracted
+90,Nutritional Status of Adults (age 15-49 years),,Women who have high risk waist-to-hip ratio (≥0.85) (%),25,extracted
+91,Nutritional Status of Adults (age 15-49 years),,Men who have high risk waist-to-hip ratio (≥0.90) (%),25,extracted
+92,Anaemia among Children and Adults,,Children age 6-59 months who are anaemic (<11.0 g/dl) (%),25,extracted
+93,Anaemia among Children and Adults,,Non-pregnant women age 15-49 years who are anaemic (<12.0 g/dl) (%),25,extracted
+94,Anaemia among Children and Adults,,Pregnant women age 15-49 years who are anaemic (<11.0 g/dl) (%),25,extracted
+95,Anaemia among Children and Adults,,All women age 15-49 years who are anaemic (%),25,extracted
+96,Anaemia among Children and Adults,,All women age 15-19 years who are anaemic (%),25,extracted
+97,Anaemia among Children and Adults,,Men age 15-49 years who are anaemic (<13.0 g/dl) (%),25,extracted
+98,Anaemia among Children and Adults,,Men age 15-19 years who are anaemic (<13.0 g/dl) (%),25,extracted
+99,Blood Sugar Level among Adults (age 15 years and above),Women,Blood sugar level - high (141-160 mg/dl) (%),25,extracted
+100,Blood Sugar Level among Adults (age 15 years and above),Women,Blood sugar level - very high (>160 mg/dl) (%),25,extracted
+101,Blood Sugar Level among Adults (age 15 years and above),Women,Blood sugar level - high or very high (>140 mg/dl) or taking medicine to control blood sugar level (%),25,extracted
+102,Blood Sugar Level among Adults (age 15 years and above),Men,Blood sugar level - high (141-160 mg/dl) (%),25,extracted
+103,Blood Sugar Level among Adults (age 15 years and above),Men,Blood sugar level - very high (>160 mg/dl) (%),25,extracted
+104,Blood Sugar Level among Adults (age 15 years and above),Men,Blood sugar level - high or very high (>140 mg/dl) or taking medicine to control blood sugar level (%),25,extracted
+105,Hypertension among Adults (age 15 years and above),Women,Mildly elevated blood pressure (Systolic 140-159 mm of Hg and/or Diastolic 90-99 mm of Hg) (%),25,extracted
+106,Hypertension among Adults (age 15 years and above),Women,Moderately or severely elevated blood pressure (Systolic ≥160 mm of Hg and/or Diastolic ≥100 mm of Hg) (%),25,extracted
+107,Hypertension among Adults (age 15 years and above),Women,Elevated blood pressure (Systolic ≥140 mm of Hg and/or Diastolic ≥90 mm of Hg) or taking medicine to control blood pressure (%),25,extracted
+108,Hypertension among Adults (age 15 years and above),Men,Mildly elevated blood pressure (Systolic 140-159 mm of Hg and/or Diastolic 90-99 mm of Hg) (%),25,extracted
+109,Hypertension among Adults (age 15 years and above),Men,Moderately or severely elevated blood pressure (Systolic ≥160 mm of Hg and/or Diastolic ≥100 mm of Hg) (%),25,extracted
+110,Hypertension among Adults (age 15 years and above),Men,Elevated blood pressure (Systolic ≥140 mm of Hg and/or Diastolic ≥90 mm of Hg) or taking medicine to control blood pressure (%),25,extracted
+111,Screening for Cancer among Adults (age 30-49 years),Women,Ever undergone a screening test for cervical cancer (%),26,extracted
+112,Screening for Cancer among Adults (age 30-49 years),Women,Ever undergone a breast examination for breast cancer (%),26,extracted
+113,Screening for Cancer among Adults (age 30-49 years),Women,Ever undergone an oral cavity examination for oral cancer (%),26,extracted
+114,Screening for Cancer among Adults (age 30-49 years),Men,Ever undergone an oral cavity examination for oral cancer (%),26,extracted
+115,Knowledge of HIV/AIDS among Adults (age 15-49 years),,Women who have comprehensive knowledge of HIV/AIDS (%),26,manual
+116,Knowledge of HIV/AIDS among Adults (age 15-49 years),,Men who have comprehensive knowledge of HIV/AIDS (%),26,manual
+117,Knowledge of HIV/AIDS among Adults (age 15-49 years),,Women who know that consistent condom use can reduce the chance of getting HIV/AIDS (%),26,extracted
+118,Knowledge of HIV/AIDS among Adults (age 15-49 years),,Men who know that consistent condom use can reduce the chance of getting HIV/AIDS (%),26,extracted
+119,Women's Empowerment (women age 15-49 years),,Currently married women who usually participate in three household decisions (%),26,extracted
+120,Women's Empowerment (women age 15-49 years),,Women who worked in the last 12 months and were paid in cash (%),26,extracted
+121,Women's Empowerment (women age 15-49 years),,Women owning a house and/or land (alone or jointly with others) (%),26,extracted
+122,Women's Empowerment (women age 15-49 years),,Women having a bank or savings account that they themselves use (%),26,extracted
+123,Women's Empowerment (women age 15-49 years),,Women having a mobile phone that they themselves use (%),26,extracted
+124,Women's Empowerment (women age 15-49 years),,Women age 15-24 years who use hygienic methods of protection during their menstrual period (%),26,extracted
+125,Gender Based Violence (age 18-49 years),,Ever-married women age 18-49 years who have ever experienced spousal violence (%),26,extracted
+126,Gender Based Violence (age 18-49 years),,Ever-married women age 18-49 years who have experienced physical violence during any pregnancy (%),26,extracted
+127,Gender Based Violence (age 18-49 years),,Young women age 18-29 years who experienced sexual violence by age 18 (%),26,extracted
+128,Tobacco Use and Alcohol Consumption among Adults (age 15 years and above),,Women age 15 years and above who use any kind of tobacco (%),26,extracted
+129,Tobacco Use and Alcohol Consumption among Adults (age 15 years and above),,Men age 15 years and above who use any kind of tobacco (%),26,extracted
+130,Tobacco Use and Alcohol Consumption among Adults (age 15 years and above),,Women age 15 years and above who consume alcohol (%),26,extracted
+131,Tobacco Use and Alcohol Consumption among Adults (age 15 years and above),,Men age 15 years and above who consume alcohol (%),26,extracted
