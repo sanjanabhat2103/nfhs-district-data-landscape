@@ -10,3 +10,4 @@ Source PDFs are not included in this repository because of file size. Each file 
 | nfhs5_bihar_state_district_compendium.pdf | https://data.opencity.in/dataset/national-family-health-survey-nfhs-5-2019-21 | IIPS / MoHFW | 2026-11-25 |
 | nfhs6_kerala_state_district_compendium.pdf | https://www.nfhsiips.in/nfhsuser/publication.php (NFHS-6 → State and District Fact Sheet Compendium (Provisional) → Kerala) | IIPS / MoHFW | 2026-11-28 |
 | nfhs6_bihar_state_district_compendium.pdf | https://www.nfhsiips.in/nfhsuser/publication.php (NFHS-6 → State and District Fact Sheet Compendium (Provisional) → Bihar) | IIPS / MoHFW | 2026-11-28 |
+| crs_report_2024.pdf | https://censusindia.gov.in/nada/index.php/catalog/47155 | ORGI (Ministry of Home Affairs) | 2026-11-30 |
