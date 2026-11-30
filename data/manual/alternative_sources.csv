@@ -1,0 +1,44 @@
+nfhs5_num,alternative_source,alt_level,coverage,note
+3,Census 2011,District,outdated_only,Last census count is from 2011; Census 2027 not yet published
+4,CRS (registered births by sex); SRS,District (CRS counts); State (SRS),district_proxy,CRS district births by sex allow a registered sex ratio; recorded by place of occurrence not residence
+5,CRS (level of registration),State,state_only,CRS district tables give counts only; registration cannot measure its own gaps; NFHS was the independent household check
+6,CRS (level of registration),State,state_only,As above for deaths
+9,SBM-G; Mission Antyodaya,Village / Gram Panchayat,district_proxy,Declared ODF status and toilet availability; not verified household use
+10,PMUY connection data (not in ecosystem table),District,district_proxy,Counts LPG connections issued; not whether households cook with clean fuel
+13,UDISE+ (not in ecosystem table),School / District,district_proxy,Enrolment records; NFHS-6 adds a different pre-school indicator (age 2-4)
+14,PLFS (not in ecosystem table); Census 2011,State (PLFS); District (Census 2011),state_only,No current district-level literacy estimate
+15,PLFS (not in ecosystem table); Census 2011,State (PLFS); District (Census 2011),state_only,No current district-level literacy estimate
+24,SRS (age-specific fertility rate 15-19),State,state_only,
+25,SRS,State,state_only,
+26,SRS; CRS (registered infant deaths),State / Natural Division (SRS); District counts (CRS),district_proxy,SRS gives IMR for groups of districts; CRS infant death counts are incomplete and by place of occurrence
+27,SRS,State,state_only,
+32,HMIS,District,district_proxy,Counts services and commodities provided in public facilities; not the share of women using the method
+33,HMIS,District,district_proxy,As above
+34,HMIS,District,district_proxy,As above
+35,HMIS,District,district_proxy,As above
+38,None identified,,none,Service quality is only measured by household surveys
+39,None identified,,none,Service quality is only measured by household surveys
+47,None identified,,none,Check NSO health consumption surveys (periodic; state level)
+52,HMIS (home deliveries by skilled attendant),District,district_proxy,Facility-reported; misses unreported home births
+65,HMIS / U-WIN (doses administered),District,district_proxy,Doses given; coverage depends on estimated target population
+70,HMIS (ORS given to diarrhoea cases),District,district_proxy,Only children seen at public facilities
+71,HMIS (zinc given to diarrhoea cases),District,district_proxy,Only children seen at public facilities
+72,HMIS (diarrhoea cases reported),District,district_proxy,Counts cases reaching facilities; cannot give the share of sick children taken for care
+90,None identified,,none,
+91,None identified,,none,
+92,None identified,,none,No population-based anaemia measure for children; NFHS-6 did not test haemoglobin
+93,None identified,,none,No population-based anaemia measure for non-pregnant women
+94,HMIS (haemoglobin tests during antenatal care),District,district_proxy,Only pregnant women attending public ANC and tested
+95,None identified,,none,
+96,None identified,,none,
+97,None identified,,none,No routine anaemia data for men
+98,None identified,,none,No routine anaemia data for men
+111,NCD screening portal (not in ecosystem table),District,district_proxy,Counts screenings done; check public availability
+112,NCD screening portal (not in ecosystem table),District,district_proxy,As above
+113,NCD screening portal (not in ecosystem table),District,district_proxy,As above
+114,NCD screening portal (not in ecosystem table),District,district_proxy,As above
+115,None identified,,none,
+116,None identified,,none,
+117,None identified,,none,
+118,None identified,,none,
+121,NFHS-6 #10 (household-level female ownership),District,district_proxy,Same survey but unit changed from women to households; confirmed in NFHS-6 district sheets (e.g. Wayanad)

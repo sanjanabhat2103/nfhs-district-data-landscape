@@ -1,0 +1,44 @@
+num_nfhs5,theme,group,name,alternative_source,alt_level,coverage,note
+3,Population and Household Profile,,"Sex ratio of the total population (females per 1,000 males)",Census 2011,District,outdated_only,Last census count is from 2011; Census 2027 not yet published
+4,Population and Household Profile,,"Sex ratio at birth for children born in the last five years (females per 1,000 males)",CRS (registered births by sex); SRS,District (CRS counts); State (SRS),district_proxy,CRS district births by sex allow a registered sex ratio; recorded by place of occurrence not residence
+5,Population and Household Profile,,Children under age 5 years whose birth was registered with the civil authority (%),CRS (level of registration),State,state_only,CRS district tables give counts only; registration cannot measure its own gaps; NFHS was the independent household check
+6,Population and Household Profile,,Deaths in the last 3 years registered with the civil authority (%),CRS (level of registration),State,state_only,As above for deaths
+9,Population and Household Profile,,Population living in households that use an improved sanitation facility (%),SBM-G; Mission Antyodaya,Village / Gram Panchayat,district_proxy,Declared ODF status and toilet availability; not verified household use
+10,Population and Household Profile,,Households using clean fuel for cooking (%),PMUY connection data (not in ecosystem table),District,district_proxy,Counts LPG connections issued; not whether households cook with clean fuel
+13,Population and Household Profile,,Children age 5 years who attended pre-primary school during the school year 2019-20 (%),UDISE+ (not in ecosystem table),School / District,district_proxy,Enrolment records; NFHS-6 adds a different pre-school indicator (age 2-4)
+14,Characteristics of Adults (age 15-49 years),,Women who are literate (%),PLFS (not in ecosystem table); Census 2011,State (PLFS); District (Census 2011),state_only,No current district-level literacy estimate
+15,Characteristics of Adults (age 15-49 years),,Men who are literate (%),PLFS (not in ecosystem table); Census 2011,State (PLFS); District (Census 2011),state_only,No current district-level literacy estimate
+24,Marriage and Fertility,,Adolescent fertility rate for women age 15-19 years,SRS (age-specific fertility rate 15-19),State,state_only,
+25,"Infant and Child Mortality Rates (per 1,000 live births)",,Neonatal mortality rate (NNMR),SRS,State,state_only,
+26,"Infant and Child Mortality Rates (per 1,000 live births)",,Infant mortality rate (IMR),SRS; CRS (registered infant deaths),State / Natural Division (SRS); District counts (CRS),district_proxy,SRS gives IMR for groups of districts; CRS infant death counts are incomplete and by place of occurrence
+27,"Infant and Child Mortality Rates (per 1,000 live births)",,Under-five mortality rate (U5MR),SRS,State,state_only,
+32,Current Use of Family Planning Methods (currently married women age 15-49 years),,IUD/PPIUD (%),HMIS,District,district_proxy,Counts services and commodities provided in public facilities; not the share of women using the method
+33,Current Use of Family Planning Methods (currently married women age 15-49 years),,Pill (%),HMIS,District,district_proxy,As above
+34,Current Use of Family Planning Methods (currently married women age 15-49 years),,Condom (%),HMIS,District,district_proxy,As above
+35,Current Use of Family Planning Methods (currently married women age 15-49 years),,Injectables (%),HMIS,District,district_proxy,As above
+38,Quality of Family Planning Services,,Health worker ever talked to female non-users about family planning (%),None identified,,none,Service quality is only measured by household surveys
+39,Quality of Family Planning Services,,Current users ever told about side effects of current method (%),None identified,,none,Service quality is only measured by household surveys
+47,Maternity Care (for last birth in the 5 years before the survey),,Average out-of-pocket expenditure per delivery in a public health facility (Rs.),None identified,,none,Check NSO health consumption surveys (periodic; state level)
+52,Delivery Care (for births in the 5 years before the survey),,Home births that were conducted by skilled health personnel (%),HMIS (home deliveries by skilled attendant),District,district_proxy,Facility-reported; misses unreported home births
+65,Child Vaccinations and Vitamin A Supplementation,,Children age 12-23 months who have received 3 doses of penta or hepatitis B vaccine (%),HMIS / U-WIN (doses administered),District,district_proxy,Doses given; coverage depends on estimated target population
+70,Treatment of Childhood Diseases (children under age 5 years),,Children with diarrhoea in the 2 weeks preceding the survey who received oral rehydration salts (ORS) (%),HMIS (ORS given to diarrhoea cases),District,district_proxy,Only children seen at public facilities
+71,Treatment of Childhood Diseases (children under age 5 years),,Children with diarrhoea in the 2 weeks preceding the survey who received zinc (%),HMIS (zinc given to diarrhoea cases),District,district_proxy,Only children seen at public facilities
+72,Treatment of Childhood Diseases (children under age 5 years),,Children with diarrhoea in the 2 weeks preceding the survey taken to a health facility or health provider (%),HMIS (diarrhoea cases reported),District,district_proxy,Counts cases reaching facilities; cannot give the share of sick children taken for care
+90,Nutritional Status of Adults (age 15-49 years),,Women who have high risk waist-to-hip ratio (≥0.85) (%),None identified,,none,
+91,Nutritional Status of Adults (age 15-49 years),,Men who have high risk waist-to-hip ratio (≥0.90) (%),None identified,,none,
+92,Anaemia among Children and Adults,,Children age 6-59 months who are anaemic (<11.0 g/dl) (%),None identified,,none,No population-based anaemia measure for children; NFHS-6 did not test haemoglobin
+93,Anaemia among Children and Adults,,Non-pregnant women age 15-49 years who are anaemic (<12.0 g/dl) (%),None identified,,none,No population-based anaemia measure for non-pregnant women
+94,Anaemia among Children and Adults,,Pregnant women age 15-49 years who are anaemic (<11.0 g/dl) (%),HMIS (haemoglobin tests during antenatal care),District,district_proxy,Only pregnant women attending public ANC and tested
+95,Anaemia among Children and Adults,,All women age 15-49 years who are anaemic (%),None identified,,none,
+96,Anaemia among Children and Adults,,All women age 15-19 years who are anaemic (%),None identified,,none,
+97,Anaemia among Children and Adults,,Men age 15-49 years who are anaemic (<13.0 g/dl) (%),None identified,,none,No routine anaemia data for men
+98,Anaemia among Children and Adults,,Men age 15-19 years who are anaemic (<13.0 g/dl) (%),None identified,,none,No routine anaemia data for men
+111,Screening for Cancer among Adults (age 30-49 years),Women,Ever undergone a screening test for cervical cancer (%),NCD screening portal (not in ecosystem table),District,district_proxy,Counts screenings done; check public availability
+112,Screening for Cancer among Adults (age 30-49 years),Women,Ever undergone a breast examination for breast cancer (%),NCD screening portal (not in ecosystem table),District,district_proxy,As above
+113,Screening for Cancer among Adults (age 30-49 years),Women,Ever undergone an oral cavity examination for oral cancer (%),NCD screening portal (not in ecosystem table),District,district_proxy,As above
+114,Screening for Cancer among Adults (age 30-49 years),Men,Ever undergone an oral cavity examination for oral cancer (%),NCD screening portal (not in ecosystem table),District,district_proxy,As above
+115,Knowledge of HIV/AIDS among Adults (age 15-49 years),,Women who have comprehensive knowledge of HIV/AIDS (%),None identified,,none,
+116,Knowledge of HIV/AIDS among Adults (age 15-49 years),,Men who have comprehensive knowledge of HIV/AIDS (%),None identified,,none,
+117,Knowledge of HIV/AIDS among Adults (age 15-49 years),,Women who know that consistent condom use can reduce the chance of getting HIV/AIDS (%),None identified,,none,
+118,Knowledge of HIV/AIDS among Adults (age 15-49 years),,Men who know that consistent condom use can reduce the chance of getting HIV/AIDS (%),None identified,,none,
+121,Women's Empowerment (women age 15-49 years),,Women owning a house and/or land (alone or jointly with others) (%),NFHS-6 #10 (household-level female ownership),District,district_proxy,Same survey but unit changed from women to households; confirmed in NFHS-6 district sheets (e.g. Wayanad)
